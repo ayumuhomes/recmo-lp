@@ -928,7 +928,7 @@ Summaries:   ~/Obsidian/Meeting Notes/</pre>
                     </div>
                     <div class="pricing-card pro">
                         <h3>Pro Monthly</h3>
-                        <div class="price"><span style="text-decoration: line-through; color: var(--text-secondary); font-size: 0.6em; font-weight: 600; margin-right: 8px;">$9.99</span>$3.99<span>/month</span></div>
+                        <div class="price"><span style="text-decoration: line-through; color: var(--text-secondary); font-size: 0.6em; font-weight: 600; margin-right: 8px;">$9.99</span>$2.99<span>/month</span></div>
                         <ul>
                             <li>Recording limit: Up to 4 hours per session</li>
                             <li>Recording history: Unlimited</li>
@@ -1001,5 +1001,16 @@ Summaries:   ~/Obsidian/Meeting Notes/</pre>
             <p style="font-style: italic; margin-top: 8px;">Record + Memo = Recmo</p>
         </div>
     </footer>
+    <!-- Send a GA4 event when the App Store download button is clicked -->
+    <script>
+      document.querySelectorAll('a.cta-button[href*="apps.apple.com"]').forEach(function (btn, i) {
+        btn.addEventListener('click', function () {
+          gtag('event', 'download_click', {
+            link_location: i === 0 ? 'hero_top' : 'hero_bottom',
+            page_lang: 'en'
+          });
+        });
+      });
+    </script>
 </body>
 </html>

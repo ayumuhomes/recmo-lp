@@ -1001,5 +1001,16 @@
             <p style="font-style: italic; margin-top: 8px;">Record + Memo = Recmo</p>
         </div>
     </footer>
+    <!-- App StoreへのDLボタンクリックをGA4イベントとして計測 -->
+    <script>
+      document.querySelectorAll('a.cta-button[href*="apps.apple.com"]').forEach(function (btn, i) {
+        btn.addEventListener('click', function () {
+          gtag('event', 'download_click', {
+            link_location: i === 0 ? 'hero_top' : 'hero_bottom',
+            page_lang: 'ja'
+          });
+        });
+      });
+    </script>
 </body>
 </html>
