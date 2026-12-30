@@ -243,7 +243,7 @@
     <main>
         <div class="container">
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last Updated: June 2026</p>
+            <p class="last-updated">Last Updated: December 2026</p>
 
             <p>This Privacy Policy explains how Recmo ("the App") handles your information.</p>
 
@@ -280,19 +280,19 @@
 
             <h3>Cloud Transmission</h3>
             <p>The App <strong>does not transmit audio recordings (audio files) to any cloud servers</strong>. Recording and transcription are processed entirely on your Mac.</p>
-            <p>However, <strong>when using the summarization feature, transcription text is sent to the OpenAI API</strong>. See "Third-Party Services" below for details.</p>
+            <p>However, <strong>when using the summarization feature, your transcription text and memos are sent to the AI provider you choose</strong>. See "Third-Party Services" below for details.</p>
 
             <h2>3. Third-Party Services</h2>
 
-            <h3>OpenAI API (Summarization Feature)</h3>
-            <p>When using the summarization feature, <strong>transcription text is sent to the OpenAI API</strong>. This is required to generate summaries.</p>
+            <h3>AI Providers (Summarization Feature)</h3>
+            <p>When using the summarization feature, <strong>your transcription text and memos are sent to the one AI provider you select in Settings (OpenAI, Anthropic, or Google)</strong>. This is required to generate summaries.</p>
             <ul>
-                <li><strong>Data sent</strong>: Transcription text and memos (used for summary generation)</li>
-                <li><strong>Data not sent</strong>: Audio files, filenames, or any other personal information</li>
-                <li><strong>API key management</strong>: You use your own OpenAI API key</li>
+                <li><strong>Data sent</strong>: Transcription text, memos, and the summary instructions (used for summary generation). If a memo contains the path of a file on your Mac, that file's name and contents (up to the first 10,000 characters) are also sent</li>
+                <li><strong>Data not sent</strong>: Audio files, or any data other than the above</li>
+                <li><strong>API key management</strong>: You use your own API key for the provider you select</li>
                 <li><strong>When data is sent</strong>: When a recording is completed with summarization enabled, or when you manually trigger re-summarization</li>
             </ul>
-            <p>For OpenAI's privacy practices, please refer to <a href="https://openai.com/privacy/" target="_blank" rel="noopener">OpenAI's Privacy Policy</a>.</p>
+            <p>For how each provider handles the data it receives, please refer to its privacy policy: <a href="https://openai.com/privacy/" target="_blank" rel="noopener">OpenAI</a> / <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic</a> / <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a></p>
 
             <div class="note">
                 <strong>Important</strong>: The summarization feature is optional. If you do not set up an API key, no transcription text will be sent to the cloud. Recording and transcription are processed on-device on your Mac, and your audio is never sent to the cloud (an internet connection may be required only the first time, to download the speech recognition model).
@@ -317,15 +317,15 @@
             <p>Audio data obtained through the Screen Recording permission is used solely for the following purposes:</p>
             <ul>
                 <li><strong>Meeting transcription</strong>: Converting audio to text using Apple's on-device speech recognition</li>
-                <li><strong>Meeting summarization</strong>: Generating summaries from transcription text (optional feature using OpenAI API)</li>
+                <li><strong>Meeting summarization</strong>: Generating summaries from transcription text (optional feature using the AI provider you select)</li>
                 <li><strong>Personal record-keeping</strong>: Allowing users to review and reference their meeting content</li>
             </ul>
 
             <h3>Data Sharing</h3>
             <ul>
                 <li><strong>Audio recordings</strong>: Never shared with third parties. All audio files are stored only on the user's Mac.</li>
-                <li><strong>Transcription</strong>: Never shared with third parties. Transcription processing is performed entirely on-device.</li>
-                <li><strong>Summarization (optional)</strong>: Only when the user enables the summarization feature and provides their own OpenAI API key, the transcription text (not audio) is sent to the OpenAI API.</li>
+                <li><strong>Transcription</strong>: Never shared with third parties unless you use the summarization feature. Transcription processing is performed entirely on-device.</li>
+                <li><strong>Summarization (optional)</strong>: Only when the user enables the summarization feature and provides their own API key, the transcription text and memos (not audio) are sent to the selected AI provider (OpenAI, Anthropic, or Google).</li>
             </ul>
 
             <h3>Data Storage Location</h3>
@@ -364,7 +364,7 @@
             <p>The App implements the following security measures:</p>
             <ul>
                 <li>All data is stored locally and managed on your encrypted file system</li>
-                <li>Communication with the OpenAI API is encrypted via HTTPS</li>
+                <li>Communication with the AI provider is encrypted via HTTPS</li>
                 <li>The app runs in a sandboxed environment with restricted access to only permitted folders</li>
             </ul>
 

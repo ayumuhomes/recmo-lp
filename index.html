@@ -732,7 +732,7 @@
                         </li>
                     </ul>
                     <div class="note">
-                        <strong>要約機能について</strong>: 要約を利用する場合のみ、文字起こしテキストをOpenAI APIに送信します（音声データは送信されません）。要約機能はオプションです。
+                        <strong>要約機能について</strong>: 要約を利用する場合のみ、文字起こしテキストとメモを、選んだAIサービス（OpenAI・Anthropic・Google のいずれか）に送信します（音声データは送信されません）。要約機能はオプションです。
                     </div>
                 </div>
 
@@ -805,7 +805,7 @@
                         <div class="arch-step">
                             <div class="arch-step-icon">📋</div>
                             <div class="arch-step-title">要約</div>
-                            <div class="arch-step-desc">OpenAI API</div>
+                            <div class="arch-step-desc">OpenAI / Anthropic / Google</div>
                         </div>
                         <span class="arch-badge arch-badge-optional">オプション</span>
                     </div>
@@ -951,7 +951,7 @@
 
                 <div class="faq-item">
                     <h4>Q. 要約機能を使うと何が送信されますか？</h4>
-                    <p>A. 要約機能を使用する場合、文字起こしテキストのみがOpenAI APIに送信されます。音声データ、ファイル名、メタデータは送信されません。</p>
+                    <p>A. 要約機能を使用する場合、文字起こしテキストとメモが、設定で選んだAIサービス（OpenAI・Anthropic・Google のいずれか）に送信されます。メモにMac内のファイルの場所（パス）を書いた場合は、そのファイルの名前と内容も送信されます。音声データは送信されません。</p>
                 </div>
 
                 <div class="faq-item">
@@ -961,7 +961,7 @@
 
                 <div class="faq-item">
                     <h4>Q. 要約機能にはAPIキーが必要ですか？</h4>
-                    <p>A. はい、要約機能を利用するにはOpenAI APIキーが必要です。APIキーは<a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">OpenAIのサイト</a>から取得できます（別途OpenAIアカウントの作成と従量課金の設定が必要です）。文字起こしはローカルで完結するため、APIキーなしでも利用できます。</p>
+                    <p>A. はい、要約機能を利用するにはOpenAI・Anthropic・Google のいずれかのAPIキーが必要です。APIキーは<a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener">OpenAI</a>、<a href="https://platform.claude.com/" target="_blank" rel="noopener">Anthropic</a>、<a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google</a>の各サイトから取得できます（各サービスのアカウントが必要で、利用料がかかる場合があります）。文字起こしはローカルで完結するため、APIキーなしでも利用できます。</p>
                 </div>
 
                 <div class="faq-item">
